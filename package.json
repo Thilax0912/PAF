@@ -1,0 +1,51 @@
+{
+  "name": "smart-campus-hub",
+  "version": "1.0.0",
+  "description": "Smart Campus Operations Hub - Authentication, Notifications & Security Module",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd backend && mvn spring-boot:run",
+    "start:frontend": "cd frontend && npm start",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend && mvn clean install",
+    "install:frontend": "cd frontend && npm install",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:backend": "cd backend && mvn clean package",
+    "build:frontend": "cd frontend && npm run build",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "cd backend && mvn test",
+    "test:frontend": "cd frontend && npm test",
+    "clean": "npm run clean:backend && npm run clean:frontend",
+    "clean:backend": "cd backend && mvn clean",
+    "clean:frontend": "cd frontend && rm -rf node_modules build"
+  },
+  "keywords": [
+    "spring-boot",
+    "react",
+    "authentication",
+    "notifications",
+    "security",
+    "websocket",
+    "jwt",
+    "oauth2",
+    "campus"
+  ],
+  "author": "Smart Campus Hub Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thilax0912/PAF.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Thilax0912/PAF/issues"
+  },
+  "homepage": "https://github.com/Thilax0912/PAF#readme",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "java": ">=17.0.0"
+  }
+}
