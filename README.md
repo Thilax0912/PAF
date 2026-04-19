@@ -26,6 +26,8 @@ A comprehensive authentication and security module for Smart Campus Operations H
 
 ## Technology Stack
 
+
+
 ### Backend
 - **Spring Boot 3.2.0**: Java framework
 - **Spring Security**: Authentication & authorization
